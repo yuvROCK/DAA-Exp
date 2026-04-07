@@ -57,4 +57,4 @@ int main()
     boyerMoore(text, pattern);
 
     return 0;
-}
+} 
